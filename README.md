@@ -45,17 +45,16 @@ python3 -m venv .venv
 
 화면은 목소리를 따라갑니다. 대본을 고치면 목소리를 다시 뽑고, 타임라인이 그 길이에 맞춰 장면을 다시 배치하고, 사운드가 같은 프레임 위에 다시 깔려요.
 
-```mermaid
-flowchart LR
-  A["script.json<br>대본 · 강조 단어"] --> B["voice takes<br>줄마다 4번 녹음"]
-  B --> C["voice pick<br>가장 또렷한 테이크"]
-  C --> D["voice tighten<br>쉼 줄이기 · 1.04배속"]
-  D --> E["voice measure<br>단어별 시각"]
-  E --> F["timeline<br>모든 장면 · 큐 프레임"]
-  F --> G["soundtrack<br>음악 · 효과음 · 목소리"]
-  F --> H["Remotion<br>장면 코드"]
-  G --> H
-  H --> I["render<br>mp4 · 썸네일"]
+```
+script.json ─▶ voice takes ─▶ voice pick ─▶ voice tighten ─▶ voice measure
+                                                                   │
+                                                                   ▼
+                                                             timeline.json
+                                                               │       │
+                                                               ▼       ▼
+                        out/<id>.mp4 ◀─ render ◀─ Remotion scenes   soundtrack.wav
+                                                        ▲              │
+                                                        └──────────────┘
 ```
 
 | 단계 | 명령 | 결과물 |
