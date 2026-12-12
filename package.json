@@ -1,0 +1,32 @@
+{
+  "name": "modu-motion",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Code-first motion studio for 모두의AI스쿨 short-form ads — Remotion + a Python voice/sound pipeline.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "new": "node scripts/new-video.mjs",
+    "render": "node scripts/render.mjs",
+    "still": "node scripts/render.mjs --still",
+    "voice": "node scripts/py.mjs voice",
+    "timeline": "node scripts/py.mjs timeline",
+    "music": "node scripts/py.mjs music",
+    "soundtrack": "node scripts/py.mjs soundtrack",
+    "check": "tsc --noEmit && node scripts/check-assets.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

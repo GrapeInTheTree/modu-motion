@@ -1,0 +1,12 @@
+{
+  "name": "warm-ko",
+  "about": "Warm, calm mid-low Korean female narrator. Synthetic — designed from a text prompt, not cloned from a real person.",
+  "reference": "reference.wav",
+  "text": "할 일은 쌓이는데, 사람 쓰긴 아깝죠. 그럴 땐, 에이아이 비서 둘을 직원처럼 쓰세요.",
+  "seed": 3000,
+  "designed_with": {
+    "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+    "seed": 2000,
+    "prompt": "A Korean woman in her early thirties with a warm, calm mid-low voice. Polished and trustworthy like a premium brand commercial, relaxed pace, a gentle smile in the voice, very natural."
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+out/
+.work/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
+*.key
+# Licensed music is downloaded by `npm run music`, never committed (Mixkit forbids redistributing the file itself).
+*.mp3

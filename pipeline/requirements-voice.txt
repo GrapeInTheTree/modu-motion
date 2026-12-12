@@ -1,0 +1,5 @@
+# voice-over generation (heavy: downloads Qwen3-TTS and Whisper weights on first run)
+-r requirements.txt
+torch>=2.4
+qwen-tts>=0.1.1
+faster-whisper>=1.1
